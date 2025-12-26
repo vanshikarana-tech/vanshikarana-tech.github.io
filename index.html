@@ -997,6 +997,18 @@
       flex-wrap: wrap;
       gap: 6px;
     }
+    .back-link {
+      display: inline-block;
+      margin: 12px;
+      font-size: 0.9rem;
+      color: var(--primary);
+      text-decoration: underline;
+      font-weight: 600;
+      background: #f0f0f0;
+        padding: 5px;
+        
+        
+    } 
 
     /* ---------- RESPONSIVE ---------- */
     @media (max-width: 992px) {
@@ -1048,6 +1060,10 @@
   </style>
 </head>
 <body>
+  <header>
+    <a class="back-link" href="./allcollections.html">Go to All Collections Page</a>
+    <a class="back-link" href="./address.html">Go to Address Page</a>
+  </header>
   <!-- DARK MODE TOGGLE CHECKBOX + LOADER -->
   <input type="checkbox" id="dark-toggle" />
   <div class="loader-overlay">
